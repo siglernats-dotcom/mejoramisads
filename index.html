@@ -198,6 +198,12 @@ footer{border-top:2px solid var(--ink);padding:26px 0;text-align:center;color:va
 .plans.four li{position:relative;padding-left:26px;margin-bottom:11px;font-size:.98rem;line-height:1.4}
 .plans.four li::before{content:"✓";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:var(--ink);font-size:.7rem;font-weight:700;display:grid;place-items:center;line-height:1}
 .plans.four .btn{text-align:center;padding:13px 18px;width:100%}
+
+/* ---------- INSIGNIA GOOGLE PARTNER (pie de página) ---------- */
+.partner-badge{display:flex;justify-content:center;margin-bottom:16px}
+.partner-badge a{display:inline-block;line-height:0;transition:transform .15s}
+.partner-badge a:hover{transform:scale(1.04)}
+.partner-badge img{height:70px;width:auto;max-width:100%}  /* cambia 70px para hacerla más grande o chica */
 </style>
 </head>
 <body>
@@ -460,7 +466,22 @@ footer{border-top:2px solid var(--ink);padding:26px 0;text-align:center;color:va
   </section>
 </main>
 
-<footer><div class="wrap">© <span id="y"></span> Nats Sigler 2026-2027 · Google Ads y Tag Manager · +52 55 5103 1461</div></footer>
+<footer>
+  <div class="wrap">
+
+    <!-- ===== INSIGNIA GOOGLE PARTNER =====
+         1) Cambia el href por el enlace de tu perfil en Google Partners
+         2) Cambia el src si tu archivo se llama distinto
+         Para quitarla, borra solo este bloque <div class="partner-badge"> -->
+    <div class="partner-badge">
+      <a href="https://www.google.com/partners/agency?id=1842936893" target="_blank" rel="noopener" aria-label="Google Partner: ver perfil verificado">
+        <img src="img/Partner-RGB.png" alt="Insignia Google Partner" loading="lazy">
+      </a>
+    </div>
+
+    © <span id="y"></span> Nats Sigler 2026-2027 · Google Ads y Tag Manager · +52 55 5103 1461
+  </div>
+</footer>
 
 <!-- Botón flotante de WhatsApp -->
 <a class="wa wa-link" data-msg="Hola, vengo de tu página web y quiero más información" href="#" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener">
